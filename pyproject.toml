@@ -1,0 +1,11 @@
+[project]
+name = "otel-agent-evidence-sample"
+version = "0.1.0"
+description = "Minimal non-envelope sample linking agent runtime telemetry to external evidence with an opaque correlation id."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "FugoP" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
