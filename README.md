@@ -86,4 +86,4 @@ Experimental sample for discussion. Not a specification.
 
 ## License
 
-Apache-2.0
+MIT
